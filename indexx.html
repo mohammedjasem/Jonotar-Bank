@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Halal Bank</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  
+  <style>
+    input[type=number]::-webkit-outer-spin-button,
+    input[type=number]::-webkit-inner-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+
+    input[type=number] {
+      -moz-appearance: textfield;
+    }
+  </style>
+</head>
+<body class="bg-gray-100 min-h-screen">
+
+  <header class="bg-gray-800 text-white text-center py-4 text-2xl font-bold">
+    Jonotar Bank
+  </header>
+
+  <section class="bg-gray-300 text-center py-4 text-lg font-semibold">
+    Balance: <span id="balance">0</span> BDT
+  </section>
+
+  <section class="flex flex-col md:flex-row justify-center items-start bg-gray-200 py-6 space-y-4 md:space-y-0 md:space-x-8">
+
+    <div class="bg-white border rounded p-4 w-72 text-center shadow-sm">
+      <h2 class="font-semibold mb-2">Deposit</h2>
+      <input id="depositAmount" type="number" placeholder="Enter amount" class="border p-2 w-full mb-3 focus:outline-none">
+      <button id="depositBtn" class="bg-gray-800 text-white px-4 py-1 w-full">Deposit</button>
+    </div>
+
+    <div class="bg-white border rounded p-4 w-72 text-center shadow-sm">
+      <h2 class="font-semibold mb-2">Withdraw</h2>
+      <input id="withdrawAmount" type="number" placeholder="Enter amount" class="border p-2 w-full mb-3 focus:outline-none">
+      <button id="withdrawBtn" class="bg-gray-800 text-white px-4 py-1 w-full">Withdraw</button>
+    </div>
+
+  </section>
+
+  <section class="p-6">
+    <table class="w-full border border-gray-400 border-collapse">
+      <thead class="bg-gray-300">
+        <tr>
+          <th class="border border-gray-400 p-2">Serial</th>
+          <th class="border border-gray-400 p-2">Amount (BDT)</th>
+          <th class="border border-gray-400 p-2">Type</th>
+        </tr>
+      </thead>
+      <tbody id="history" class="bg-white"></tbody>
+    </table>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
